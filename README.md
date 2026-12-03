@@ -45,6 +45,7 @@ Most "free tools" lists are assembled from other lists. This one is not. A tool 
 - [PDF24 Tools](https://tools.pdf24.org/en/pdf-to-word) - Free PDF toolset; we converted a PDF into an editable Word file and 11 of 11 content checks matched. [Our test](https://mokhames.com/en/articles/pdf24/)
 - [Google Drive OCR](https://drive.google.com) - The free OCR hiding inside Google Drive: open a photo or scanned document and get editable text. [Our test](https://mokhames.com/en/articles/google-drive-ocr/)
 - [Convertio](https://convertio.co) - Browser file converter covering 300+ formats; we tested it on WEBP photos that would not open until converted to JPG. [Our test](https://mokhames.com/en/articles/convertio/)
+- [Billsmith](https://billsmith.app/) - Free invoice, estimate and receipt maker in the browser with no sign-up; downloads as PDF or Word, with UK VAT, CIS deductions and US sales tax.
 - [Merge PDF](https://mokhames.com/en/tools/pdf-merge/) - Combines PDF files in your browser; files are never uploaded. (by MoKhames)
 - [Split PDF](https://mokhames.com/en/tools/pdf-split/) - Splits a PDF into separate files locally in your browser. (by MoKhames)
 - [Extract PDF Pages](https://mokhames.com/en/tools/pdf-extract-pages/) - Pulls selected pages out of a PDF, entirely on your device. (by MoKhames)
