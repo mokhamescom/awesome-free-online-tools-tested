@@ -72,6 +72,7 @@ Most "free tools" lists are assembled from other lists. This one is not. A tool 
 
 ## Everyday Utilities
 
+- [Device Tool Shed Keyboard Test](https://devicetoolshed.com/keyboard-test/) - See which key presses register on a live keyboard layout.
 - [Puter](https://puter.com) - A full desktop environment in a browser tab; we edited a document in it, saved it, and came back to it. [Our test](https://mokhames.com/en/articles/puter/)
 - [PairDrop](https://pairdrop.net) - Sends files between two nearby devices straight from the browser — no account, no install. [Our test](https://mokhames.com/en/articles/pairdrop/)
 - [Wormhole](https://wormhole.app) - Encrypted big-file sharing through a single link; we sent a 34.6 MB file with it. [Our test](https://mokhames.com/en/articles/wormhole/)
