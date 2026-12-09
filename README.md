@@ -24,6 +24,7 @@ Most "free tools" lists are assembled from other lists. This one is not. A tool 
 ## Image & Design
 
 - [Photopea](https://www.photopea.com) - A complete Photoshop-style editor that runs in a browser tab — layers, masks, PSD support — free with no account; we built a real poster with it and exported clean PNG/JPG files. [Our test](https://mokhames.com/en/articles/photopea/)
+- [Photo Tool Shed](https://phototoolshed.com/image-compressor/) - Free browser image compressor with output format, quality and target-size controls. A test converted a 151 KB, 1600 × 970 PNG to a 56 KB WebP at the same dimensions.
 - [Canva](https://www.canva.com) - Design platform whose free plan we pushed through three real jobs: a complete resume, a poster, and a 13-slide presentation. [Our test](https://mokhames.com/en/articles/canva/)
 - [Squoosh](https://squoosh.app) - Google's image compressor; in our test a photo came out 42% smaller with no visible difference. [Our test](https://mokhames.com/en/articles/squoosh/)
 - [TinyPNG](https://tinypng.com) - Long-running free image compressor; our test photo shrank 21%, and a PNG came out 67% lighter. [Our test](https://mokhames.com/en/articles/tinypng/)
