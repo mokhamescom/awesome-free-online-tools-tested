@@ -118,6 +118,7 @@ Free calculators and converters from the MoKhames tools hub — all run locally 
 - [BMI Calculator](https://mokhames.com/en/tools/bmi-calculator/) - Body mass index from height and weight.
 - [Age Calculator](https://mokhames.com/en/tools/age-calculator/) - Exact age in years, months and days from a birth date.
 - [Date Difference Calculator](https://mokhames.com/en/tools/date-difference-calculator/) - Days, weeks and months between two dates.
+- [Cubic Equation Solver](https://www.cubicequationsolver.com/)
 
 ## How We Test
 
