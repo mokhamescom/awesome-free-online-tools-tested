@@ -119,6 +119,10 @@ Free calculators and converters from the MoKhames tools hub — all run locally 
 - [Age Calculator](https://mokhames.com/en/tools/age-calculator/) - Exact age in years, months and days from a birth date.
 - [Date Difference Calculator](https://mokhames.com/en/tools/date-difference-calculator/) - Days, weeks and months between two dates.
 
+### Community calculators
+
+- [Gaming PC Hosting Electricity Calculator](https://vexioagency.github.io/pc-hosting-costs/) - Estimates extra electricity cost and the paid hours needed to cover it when renting out a spare gaming PC.
+
 ## How We Test
 
 Every third-party tool above went through the same routine on [mokhames.com](https://mokhames.com):
