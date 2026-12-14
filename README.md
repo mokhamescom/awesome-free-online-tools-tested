@@ -105,6 +105,7 @@ Free calculators and converters from the MoKhames tools hub — all run locally 
 - [Platform Fee Calculator](https://mokhames.com/en/tools/fee-calculator/) - What Gumroad, Khamsat, Fiverr and Upwork actually take from a sale.
 - [Currency Converter](https://mokhames.com/en/tools/currency-converter/) - Converts between world currencies at daily reference rates.
 - [Length & Distance Converter](https://mokhames.com/en/tools/length-converter/) - Meters, feet, miles, and everything between.
+- [Marquorum Commission Calculator](https://marquorum.com/commissions-and-payouts#commission-calculator-title) - Illustrates recurring affiliate commission for a selected subscription plan, commission rate and number of successful payments.
 - [Weight & Mass Converter](https://mokhames.com/en/tools/weight-converter/) - Kilograms, pounds, ounces, tons and more.
 - [Temperature Converter](https://mokhames.com/en/tools/temperature-converter/) - Celsius, Fahrenheit and Kelvin.
 - [Area Converter](https://mokhames.com/en/tools/area-converter/) - Square meters, acres, hectares and more.
