@@ -66,6 +66,7 @@ Most "free tools" lists are assembled from other lists. This one is not. A tool 
 ## AI Tools
 
 - [NotebookLM](https://notebooklm.google.com) - Google's research assistant: ask questions about your own sources and get answers cited back to them. [Our test](https://mokhames.com/en/articles/notebooklm/)
+- [PixApply YouTube Summarizer](https://pixapply.com/uygulama/youtube-summarizer) - Summarizes long YouTube videos into short notes using AI; free to use in the browser, no signup.
 - [Pomelli](https://labs.google.com/pomelli) - Google's free AI marketing helper for small businesses; we built a real campaign with it. [Our test](https://mokhames.com/en/articles/pomelli/)
 - [Google Lens](https://lens.google.com) - Visual search and camera translation; it translated all 4 French lines on a sign correctly in our test. [Our test](https://mokhames.com/en/articles/google-lens/)
 - [SpeakTwin](https://speaktwin.com/en) - English pronunciation lessons built from real videos; we tested its method hands-on. [Our test](https://mokhames.com/en/articles/speaktwin/)
