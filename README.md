@@ -23,20 +23,21 @@ Most "free tools" lists are assembled from other lists. This one is not. A tool 
 
 ## Image & Design
 
-- [Photopea](https://www.photopea.com) - A complete Photoshop-style editor that runs in a browser tab — layers, masks, PSD support — free with no account; we built a real poster with it and exported clean PNG/JPG files. [Our test](https://mokhames.com/en/articles/photopea/)
-- [Canva](https://www.canva.com) - Design platform whose free plan we pushed through three real jobs: a complete resume, a poster, and a 13-slide presentation. [Our test](https://mokhames.com/en/articles/canva/)
-- [Squoosh](https://squoosh.app) - Google's image compressor; in our test a photo came out 42% smaller with no visible difference. [Our test](https://mokhames.com/en/articles/squoosh/)
-- [TinyPNG](https://tinypng.com) - Long-running free image compressor; our test photo shrank 21%, and a PNG came out 67% lighter. [Our test](https://mokhames.com/en/articles/tinypng/)
-- [Cleanup.pictures](https://cleanup.pictures) - Brush-based object eraser — not a background remover; we erased people from a beach photo with it (free exports are capped at 720p). [Our test](https://mokhames.com/en/articles/cleanup-pictures/)
-- [Palette.fm](https://palette.fm) - Colorizes black-and-white photos with AI; we tested it on an old beach photograph. [Our test](https://mokhames.com/en/articles/palette-fm/)
-- [Upscayl](https://upscayl.org) - Free, open-source AI image upscaler that enlarges photos up to 4x on your own machine. [Our test](https://mokhames.com/en/articles/upscayl/)
 - [Adobe Firefly](https://www.adobe.com/products/firefly/features/remove-background.html) - Adobe's AI suite; we tested its background-removal feature on a beach photo. [Our test](https://mokhames.com/en/articles/adobe-firefly/)
-- [Napkin AI](https://www.napkin.ai) - Paste text and get a finished infographic; we turned 7 lines of text into one. [Our test](https://mokhames.com/en/articles/napkin-ai/)
-- [Gamma](https://gamma.app) - Turns one line of text into a complete presentation; our prompt produced a finished 6-slide deck. [Our test](https://mokhames.com/en/articles/gamma/)
 - [BRIA RMBG 3.0](https://huggingface.co/spaces/briaai/BRIA-RMBG-3.0) - Free background remover running on Bria's official Hugging Face Space — no account, no watermark; we ran it on 4 real images including curly hair and a glass vase (note: the model is licensed for non-commercial use). [Our test](https://mokhames.com/en/articles/remove-bg-alternatives/)
-- [MoKhames Background Remover](https://mokhames.com/en/tools/remove-background/) - Removes photo backgrounds entirely inside your browser with the open-source ISNet model — your image is never uploaded to any server. (by MoKhames)
+- [Canva](https://www.canva.com) - Design platform whose free plan we pushed through three real jobs: a complete resume, a poster, and a 13-slide presentation. [Our test](https://mokhames.com/en/articles/canva/)
+- [Cleanup.pictures](https://cleanup.pictures) - Brush-based object eraser — not a background remover; we erased people from a beach photo with it (free exports are capped at 720p). [Our test](https://mokhames.com/en/articles/cleanup-pictures/)
+- [Gamma](https://gamma.app) - Turns one line of text into a complete presentation; our prompt produced a finished 6-slide deck. [Our test](https://mokhames.com/en/articles/gamma/)
 - [Image Compressor](https://mokhames.com/en/tools/image-compressor/) - Compresses images locally in your browser; the file never leaves your device. (by MoKhames)
 - [Image Resizer](https://mokhames.com/en/tools/image-resizer/) - Resizes images locally in your browser to exact dimensions. (by MoKhames)
+- [LobbyClip photo layout](https://www.lobbyclip.com/) - Arrange two photos, preview the layout, and download a free PNG without signup; separate AI video generation is paid.
+- [MoKhames Background Remover](https://mokhames.com/en/tools/remove-background/) - Removes photo backgrounds entirely inside your browser with the open-source ISNet model — your image is never uploaded to any server. (by MoKhames)
+- [Napkin AI](https://www.napkin.ai) - Paste text and get a finished infographic; we turned 7 lines of text into one. [Our test](https://mokhames.com/en/articles/napkin-ai/)
+- [Palette.fm](https://palette.fm) - Colorizes black-and-white photos with AI; we tested it on an old beach photograph. [Our test](https://mokhames.com/en/articles/palette-fm/)
+- [Photopea](https://www.photopea.com) - A complete Photoshop-style editor that runs in a browser tab — layers, masks, PSD support — free with no account; we built a real poster with it and exported clean PNG/JPG files. [Our test](https://mokhames.com/en/articles/photopea/)
+- [Squoosh](https://squoosh.app) - Google's image compressor; in our test a photo came out 42% smaller with no visible difference. [Our test](https://mokhames.com/en/articles/squoosh/)
+- [TinyPNG](https://tinypng.com) - Long-running free image compressor; our test photo shrank 21%, and a PNG came out 67% lighter. [Our test](https://mokhames.com/en/articles/tinypng/)
+- [Upscayl](https://upscayl.org) - Free, open-source AI image upscaler that enlarges photos up to 4x on your own machine. [Our test](https://mokhames.com/en/articles/upscayl/)
 
 ## PDF & Documents
 
