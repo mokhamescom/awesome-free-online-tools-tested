@@ -56,6 +56,7 @@ Most "free tools" lists are assembled from other lists. This one is not. A tool 
 
 ## Video & Audio
 
+- [ExactGIF](https://exactgif.com/) - Convert a video to an animated GIF under a specified file size in the browser.
 - [Google Flow](https://labs.google) - Google's AI filmmaking tool; one sentence from us became a video clip (Veo 3.1, 20 credits). [Our test](https://mokhames.com/en/articles/google-flow/)
 - [VocalRemover](https://vocalremover.org) - Splits a song into vocals and accompaniment; we turned a 1939 recording into a karaoke track. [Our test](https://mokhames.com/en/articles/vocalremover/)
 - [TurboScribe](https://turboscribe.ai) - Free audio-to-text transcription — read our test first for the 30-minute catch we found. [Our test](https://mokhames.com/en/articles/turboscribe/)
