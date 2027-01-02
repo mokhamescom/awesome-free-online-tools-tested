@@ -72,6 +72,7 @@ Most "free tools" lists are assembled from other lists. This one is not. A tool 
 
 ## Everyday Utilities
 
+- [InvoiceVan House Cleaning Cost Calculator](https://invoicevan.com/house-cleaning-cost-calculator) - Compare a one-time house cleaning price range with and without individual extras.
 - [Puter](https://puter.com) - A full desktop environment in a browser tab; we edited a document in it, saved it, and came back to it. [Our test](https://mokhames.com/en/articles/puter/)
 - [PairDrop](https://pairdrop.net) - Sends files between two nearby devices straight from the browser — no account, no install. [Our test](https://mokhames.com/en/articles/pairdrop/)
 - [Wormhole](https://wormhole.app) - Encrypted big-file sharing through a single link; we sent a 34.6 MB file with it. [Our test](https://mokhames.com/en/articles/wormhole/)
