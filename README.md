@@ -103,6 +103,7 @@ Free calculators and converters from the MoKhames tools hub — all run locally 
 - [Percentage Change Calculator](https://mokhames.com/en/tools/percentage-change-calculator/) - Percentage increase or decrease between two numbers.
 - [Bill Splitter](https://mokhames.com/en/tools/bill-splitter/) - Splits a bill fairly between any number of people.
 - [Platform Fee Calculator](https://mokhames.com/en/tools/fee-calculator/) - What Gumroad, Khamsat, Fiverr and Upwork actually take from a sale.
+- [Whatnot Fee Calculator](https://whatnot-fee-calculator-fawn.vercel.app/) - Whatnot commission by category and sales tier, processing, payout and break-even price.
 - [Currency Converter](https://mokhames.com/en/tools/currency-converter/) - Converts between world currencies at daily reference rates.
 - [Length & Distance Converter](https://mokhames.com/en/tools/length-converter/) - Meters, feet, miles, and everything between.
 - [Weight & Mass Converter](https://mokhames.com/en/tools/weight-converter/) - Kilograms, pounds, ounces, tons and more.
