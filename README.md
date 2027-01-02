@@ -81,6 +81,7 @@ Most "free tools" lists are assembled from other lists. This one is not. A tool 
 ## Developer Tools
 
 - [Jev / MiniCPM-OCR](https://github.com/OpenBMB/MiniCPM-OCR) - A free model that grades OCR output; we ran 12 checks on 4 invented documents with it. [Our test](https://mokhames.com/en/articles/jev/)
+- [Prism](https://thamaraiselvans2005.github.io/prism/#catalog-demo) - Compares JSON translations in the browser for missing keys, blank messages and changed placeholders.
 - [Scrolltide](https://github.com/scrolltide/ai-studio-skill) - A Claude Skill for building scroll-animated websites; we ran its method ourselves. [Our test](https://mokhames.com/en/articles/scrolltide/)
 - [Animate](https://github.com/cth9191/animate) - Writes handwriting-style explainer videos entirely in code; we produced one with it. [Our test](https://mokhames.com/en/articles/animate/)
 - [HTML Viewer](https://mokhames.com/en/tools/html-viewer/) - Opens an .html file and renders it instantly in your browser; the file is never uploaded. (by MoKhames)
