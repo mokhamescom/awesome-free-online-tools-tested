@@ -40,6 +40,7 @@ Most "free tools" lists are assembled from other lists. This one is not. A tool 
 
 ## PDF & Documents
 
+- [Doc Tool Shed](https://doctoolshed.com/) - Fill in a document template and generate an editable Word file or PDF locally.
 - [iLovePDF](https://www.ilovepdf.com) - The best-known online PDF suite; we measured its compression taking a real file from 5.07 MB down to 2.45 MB. [Our test](https://mokhames.com/en/articles/ilovepdf/)
 - [Stirling-PDF](https://www.stirlingpdf.io/) - Open-source PDF toolkit you run on your own machine — no uploads at all; we merged two files with it, split the result, and verified the pages numerically. [Our test](https://mokhames.com/en/articles/stirling-vs-ilovepdf/)
 - [PDF24 Tools](https://tools.pdf24.org/en/pdf-to-word) - Free PDF toolset; we converted a PDF into an editable Word file and 11 of 11 content checks matched. [Our test](https://mokhames.com/en/articles/pdf24/)
