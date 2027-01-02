@@ -76,7 +76,7 @@ Most "free tools" lists are assembled from other lists. This one is not. A tool 
 - [PairDrop](https://pairdrop.net) - Sends files between two nearby devices straight from the browser — no account, no install. [Our test](https://mokhames.com/en/articles/pairdrop/)
 - [Wormhole](https://wormhole.app) - Encrypted big-file sharing through a single link; we sent a 34.6 MB file with it. [Our test](https://mokhames.com/en/articles/wormhole/)
 - [VirusTotal](https://virustotal.com) - Scans files and URLs with 60+ antivirus engines at once; in our test 65 of 67 engines flagged the sample file. [Our test](https://mokhames.com/en/articles/virustotal/)
-- [Excalidraw](https://excalidraw.com) - Free, open-source virtual whiteboard; we typed one sentence and it turned it into a diagram. [Our test](https://mokhames.com/en/articles/excalidraw/)
+- [Excalidraw](https://excalidraw.com) - Free, open-source virtual whiteboard; we typed one sentence and it turned it into a diagram. [Our test](https://mokhames.com/en/articles/excalidraw/- 
 
 ## Developer Tools
 
@@ -98,6 +98,7 @@ Free calculators and converters from the MoKhames tools hub — all run locally 
 - [Zakat Calculator](https://mokhames.com/en/tools/zakat-calculator/) - Calculates zakat due on money and gold.
 - [End-of-Service Calculator (Saudi)](https://mokhames.com/en/tools/end-of-service-calculator/) - End-of-service award under the Saudi Labor Law, including resignation fractions.
 - [Hijri–Gregorian Date Converter](https://mokhames.com/en/tools/hijri-date-converter/) - Converts dates between the Hijri (Umm al-Qura) and Gregorian calendars, both ways.
+- [TryToolz Barcode Generator](https://trytoolz.com/barcode-generator/) - Creates Code 39 and EAN-13 barcodes in the browser with PNG/SVG download; in our test the 12 digits 590123412345 produced a valid EAN-13 with check digit 7 (5901234123457), no sign-up required.
 - [Saudi IBAN Validator](https://mokhames.com/en/tools/saudi-iban-validator/) - Checks a Saudi IBAN's structure and checksum (mod-97) locally.
 - [Percentage Calculator](https://mokhames.com/en/tools/percentage-calculator/) - Answers "what is X% of Y" and percentage-of-total questions.
 - [Percentage Change Calculator](https://mokhames.com/en/tools/percentage-change-calculator/) - Percentage increase or decrease between two numbers.
