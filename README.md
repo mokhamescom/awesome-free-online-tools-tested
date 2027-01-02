@@ -54,6 +54,8 @@ Most "free tools" lists are assembled from other lists. This one is not. A tool 
 - [Extract Text from PDF](https://mokhames.com/en/tools/pdf-extract-text/) - Pulls the text layer out of a PDF locally. (by MoKhames)
 - [PDF Viewer](https://mokhames.com/en/tools/pdf-viewer/) - Opens and reads PDF files in your browser; the file never leaves your device. (by MoKhames)
 
+- [Vue Office](https://freewebapp.pages.dev/vue-office) - View DOCX, XLSX, PPTX, and PDF files locally in the browser with no signup; a sample DOCX rendered correctly in our test, though it is a viewer only, not an editor.
+
 ## Video & Audio
 
 - [Google Flow](https://labs.google) - Google's AI filmmaking tool; one sentence from us became a video clip (Veo 3.1, 20 credits). [Our test](https://mokhames.com/en/articles/google-flow/)
