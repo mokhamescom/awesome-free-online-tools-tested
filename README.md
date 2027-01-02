@@ -93,6 +93,7 @@ Free calculators and converters from the MoKhames tools hub — all run locally 
 
 - [VAT Calculator](https://mokhames.com/en/tools/vat-calculator/) - Adds or extracts value-added tax from any amount.
 - [Discount Calculator](https://mokhames.com/en/tools/discount-calculator/) - Final price after a percentage discount, and how much you saved.
+- [Elegant Life Calculators](https://elegantlifeguides.com/calculators/) - Free browser calculators for home, money, health, maths and everyday jobs, with worked examples and downloadable results.
 - [Loan & Installment Calculator](https://mokhames.com/en/tools/loan-calculator/) - Monthly payment, total interest, and full cost of a loan.
 - [Compound Interest Calculator](https://mokhames.com/en/tools/compound-interest-calculator/) - How savings grow with compound interest over time.
 - [Zakat Calculator](https://mokhames.com/en/tools/zakat-calculator/) - Calculates zakat due on money and gold.
