@@ -98,6 +98,7 @@ Free calculators and converters from the MoKhames tools hub — all run locally 
 - [Zakat Calculator](https://mokhames.com/en/tools/zakat-calculator/) - Calculates zakat due on money and gold.
 - [End-of-Service Calculator (Saudi)](https://mokhames.com/en/tools/end-of-service-calculator/) - End-of-service award under the Saudi Labor Law, including resignation fractions.
 - [Hijri–Gregorian Date Converter](https://mokhames.com/en/tools/hijri-date-converter/) - Converts dates between the Hijri (Umm al-Qura) and Gregorian calendars, both ways.
+- [HYROX Training Plan](https://hyrox-training-plan-sepia.vercel.app/) - Free no-sign-up HYROX plan generator with a finish-time estimate from a recent 5 km time.
 - [Saudi IBAN Validator](https://mokhames.com/en/tools/saudi-iban-validator/) - Checks a Saudi IBAN's structure and checksum (mod-97) locally.
 - [Percentage Calculator](https://mokhames.com/en/tools/percentage-calculator/) - Answers "what is X% of Y" and percentage-of-total questions.
 - [Percentage Change Calculator](https://mokhames.com/en/tools/percentage-change-calculator/) - Percentage increase or decrease between two numbers.
