@@ -73,6 +73,7 @@ Most "free tools" lists are assembled from other lists. This one is not. A tool 
 ## Everyday Utilities
 
 - [Puter](https://puter.com) - A full desktop environment in a browser tab; we edited a document in it, saved it, and came back to it. [Our test](https://mokhames.com/en/articles/puter/)
+- [Text Tool Shed](https://texttoolshed.com/) - Count words, check readability, compare drafts, and clean pasted text in the browser.
 - [PairDrop](https://pairdrop.net) - Sends files between two nearby devices straight from the browser — no account, no install. [Our test](https://mokhames.com/en/articles/pairdrop/)
 - [Wormhole](https://wormhole.app) - Encrypted big-file sharing through a single link; we sent a 34.6 MB file with it. [Our test](https://mokhames.com/en/articles/wormhole/)
 - [VirusTotal](https://virustotal.com) - Scans files and URLs with 60+ antivirus engines at once; in our test 65 of 67 engines flagged the sample file. [Our test](https://mokhames.com/en/articles/virustotal/)
