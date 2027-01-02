@@ -91,6 +91,7 @@ Most "free tools" lists are assembled from other lists. This one is not. A tool 
 
 Free calculators and converters from the MoKhames tools hub — all run locally in your browser, no sign-up. (by MoKhames)
 
+- [Seller Tool Shed Profit Margin Calculator](https://sellertoolshed.com/profit-margin-calculator/) - Calculate gross profit, margin and markup from the item cost and selling price.
 - [VAT Calculator](https://mokhames.com/en/tools/vat-calculator/) - Adds or extracts value-added tax from any amount.
 - [Discount Calculator](https://mokhames.com/en/tools/discount-calculator/) - Final price after a percentage discount, and how much you saved.
 - [Loan & Installment Calculator](https://mokhames.com/en/tools/loan-calculator/) - Monthly payment, total interest, and full cost of a loan.
