@@ -109,6 +109,7 @@ Free calculators and converters from the MoKhames tools hub — all run locally 
 - [Temperature Converter](https://mokhames.com/en/tools/temperature-converter/) - Celsius, Fahrenheit and Kelvin.
 - [Area Converter](https://mokhames.com/en/tools/area-converter/) - Square meters, acres, hectares and more.
 - [Volume & Capacity Converter](https://mokhames.com/en/tools/volume-converter/) - Liters, gallons, cups and more.
+- [SoldFetch eBay Fee & Profit Calculator](https://soldfetch.com/tools/ebay-fee-profit-calculator) - Estimate eBay selling fees, net profit, and break-even price with free manual calculations in your browser.
 - [Speed Converter](https://mokhames.com/en/tools/speed-converter/) - km/h, mph, m/s and knots.
 - [Data Storage Converter](https://mokhames.com/en/tools/data-converter/) - Bytes up to terabytes, decimal and binary.
 - [Word & Character Counter](https://mokhames.com/en/tools/word-counter/) - Counts words, characters, sentences and lines as you type.
